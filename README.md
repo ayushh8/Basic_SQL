@@ -1,7 +1,14 @@
+## 🧠 Basic SQL Practice Queries
+
+This file contains beginner-friendly SQL commands covering all CRUD operations, `GROUP BY`, `HAVING`, `LIMIT`, `OFFSET`, and `JOIN` examples — created by **Bhaskar Ayush Saha**.
+
+---
+
+```sql
 -- =========================================
 -- 📘 Basic SQL Practice Queries for Beginners
 -- Author: Bhaskar Ayush Saha
--- Description: Covers SQL fundamentals — CREATE, INSERT, SELECT, UPDATE, DELETE, 
+-- Description: Covers SQL fundamentals — CREATE, INSERT, SELECT, UPDATE, DELETE,
 -- GROUP BY, HAVING, LIMIT, OFFSET, and JOIN queries.
 -- =========================================
 
